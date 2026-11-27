@@ -47,6 +47,7 @@ Plugins maintained and supported directly by the core Oh-My-CPA team. They adher
 | [**omc-qoder-oauth**](https://github.com/omc-community/omc-qoder-oauth) | **Qoder OAuth Provider** — Adapted for Oh-My-CPA, compatible with CLIProxyAPI: dual-portal Qoder and Qoder CN OAuth login, model discovery, OpenAI-compatible execution, and normalized quota. |
 | [**omc-trae-oauth**](https://github.com/omc-community/omc-trae-oauth) | **Trae OAuth Provider** — Adapted for Oh-My-CPA, compatible with CLIProxyAPI: dual-portal Trae and Trae CN browser OAuth login, model discovery, OpenAI-compatible execution with tool calls, and normalized quota. |
 | [**omc-opencode-zen-free**](https://github.com/omc-community/omc-opencode-zen-free) | **OpenCode Zen Free Provider** — Adapted for Oh-My-CPA, compatible with CLIProxyAPI: keyless public-credential sign-in, live free-model discovery, OpenCode-identity OpenAI-compatible execution, and preserved tool calls. |
+| [**omc-doubaowork-oauth**](https://github.com/omc-community/omc-doubaowork-oauth) | **Doubao Work OAuth Provider** — Adapted for Oh-My-CPA, compatible with CLIProxyAPI: QR code OAuth sign-in, live model discovery, OpenAI-compatible execution with tool calls, and normalized quota. |
 
 ### 🤝 Community Contributed
 Plugins developed, adapted, or maintained by third-party community developers. These plugins are reviewed before inclusion in the registry and can be installed with one click from the OMC Plugin Store:
